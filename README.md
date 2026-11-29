@@ -10,8 +10,5 @@
 
 Jeg bidrar til åpne løsninger for offentlig sektor:
 
-- [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend) gjør det mulig å søke i og lese offentlige dokumenter. Jeg har forbedret innloggingen med Ansattporten og søkefiltrene: [trygg retur etter innlogging](https://github.com/felleslosninger/einnsyn-frontend/pull/417) · [filterverdier med mellomrom](https://github.com/felleslosninger/einnsyn-frontend/pull/434) · [oversatte datofilter](https://github.com/felleslosninger/einnsyn-frontend/pull/473) · [filtre som følger URL-en](https://github.com/felleslosninger/einnsyn-frontend/pull/475).
+- [eInnsyn](https://github.com/felleslosninger/einnsyn-frontend) gjør det mulig å søke i og lese offentlige dokumenter. Jeg har forbedret innloggingen med Ansattporten og søkefiltrene: [trygg retur etter innlogging](https://github.com/felleslosninger/einnsyn-frontend/pull/417) · [filterverdier med mellomrom](https://github.com/felleslosninger/einnsyn-frontend/pull/434) · [oversatte datofilter](https://github.com/felleslosninger/einnsyn-frontend/pull/473) · [filtre som følger URL-en]().
 
-- [Watson Sak](https://github.com/navikt/watson-sak-frontend) er en frontend for saksbehandlere som arbeider med saker.
-
-- [Rekrutteringsbistand](https://github.com/navikt/rekrutteringsbistand-frontend) er NAVs rekrutteringsplattform, med en frontend bygget i Next.js.
